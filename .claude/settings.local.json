@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config --local -l)",
+      "Bash(java -version)",
+      "Bash(scoop install gradle)",
+      "Bash(gradle wrapper --gradle-version 8.13)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(ANDROID_HOME=\"$HOME/AppData/Local/Android/Sdk\")",
+      "Bash(ADB=\"$ANDROID_HOME/platform-tools/adb\")",
+      "Bash(\"$ADB\" wait-for-device)",
+      "Bash(\"$ADB\" shell getprop sys.boot_completed)",
+      "Bash(ADB=\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\")",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe wait-for-device)",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe shell getprop sys.boot_completed)",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe install app/build/outputs/apk/debug/app-debug.apk)",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe shell am start -n com.tindermirror/.app.MainActivity)",
+      "Bash(adb devices)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" devices)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" install -r app/build/outputs/apk/debug/app-debug.apk)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" shell am start -n com.tindermirror/.MainActivity)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" shell pm dump com.tindermirror)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" shell pm list packages)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" install app/build/outputs/apk/debug/app-debug.apk)",
+      "Bash(\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\" shell pm list packages -3)",
+      "Bash(ADB=\"$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe\")",
+      "Bash(\"$ADB\" shell pm list packages -3)",
+      "Bash(export ADB=\"C:/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe\")",
+      "Bash(ADB_PATH=\"C:\\\\Users\\\\lucas\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\")",
+      "Bash(\"$ADB_PATH\" shell pm list packages -3)",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe shell \"pm list packages -3\")",
+      "Bash(/c/Users/lucas/AppData/Local/Android/Sdk/platform-tools/adb.exe shell \"monkey -p com.tindermirror -c android.intent.category.LAUNCHER 1\")"
+    ]
+  }
+}
